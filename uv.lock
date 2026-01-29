@@ -496,7 +496,7 @@ wheels = [
 
 [[package]]
 name = "imagekitio"
-version = "5.1.1"
+version = "5.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -506,9 +506,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/c3/07f93d8238eb5eeb71f3332411d7724893b1e055e1c98c2bc2d46c6d6ec7/imagekitio-5.1.1.tar.gz", hash = "sha256:c4248a669c34f469d25b97df77fc71289052e8ae26d272da850048a1aa2176af", size = 232497, upload-time = "2026-01-20T06:13:45.957Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/dd/d2/197135305e296dc68cd6ca0e015a0dd349b0f456ac9817682bc3ace4ff92/imagekitio-5.1.2.tar.gz", hash = "sha256:f4d96239c866884f92bb01c1a30a49ec1c0cdb2a8ef7a17e269be3f88214f597", size = 232685, upload-time = "2026-01-29T11:44:07.651Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/91/ba/f9e5a82bdc068a1fe4098f9625b77b475e62d7129a02ecc43a952b0dd282/imagekitio-5.1.1-py3-none-any.whl", hash = "sha256:0aced7839a63d77c75f54af463b9b2a0b8fae22b882b9cc66d5a4ea219d31920", size = 262077, upload-time = "2026-01-20T06:13:44.506Z" },
+    { url = "https://files.pythonhosted.org/packages/12/ef/53df3658405af40a99e01cd34d55f8b511c6eda20d2e9bd08c1f0b1f085f/imagekitio-5.1.2-py3-none-any.whl", hash = "sha256:4a08e278f580912fdf63d5d3305fb4d1dc3b767a78180c608f35741325d866eb", size = 262080, upload-time = "2026-01-29T11:44:05.764Z" },
 ]
 
 [[package]]
